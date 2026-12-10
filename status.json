@@ -8183,18 +8183,6 @@
 "code": 200,
 "op": "2026-12-05T12:04:57+00:00"
 },
-"/nl/houtkachels/max-blank-kachels/max-blank-houtkachels/houtkachels-max-blank/houtkachel-max-blank-odin-s-7-7-kw": {
-"code": 200,
-"op": "2026-12-04T04:25:42+00:00"
-},
-"/fr/poeles-a-bois/poeles-max-blank/poeles-a-bois-max-blank/poeles-a-bois-max-blank/poele-a-bois-max-blank-odin-s-7-7-kw": {
-"code": 200,
-"op": "2026-12-04T04:25:42+00:00"
-},
-"/en/wood-stoves/max-blank-stoves/max-blank-wood-stoves/wood-stoves-max-blank/max-blank-odin-s-wood-stove-7-7-kw": {
-"code": 200,
-"op": "2026-12-04T04:25:42+00:00"
-},
 "/nl/rookgasafvoer/enkelwandige-rookgasafvoer/inox-rvs/inox-enkelwandig-ie-reeks/inspectie-element-enkelwandig-inox-ie-reeks": {
 "code": 200,
 "op": "2026-12-05T12:04:57+00:00"
@@ -15659,18 +15647,6 @@
 "code": 302,
 "op": "2026-12-05T12:04:57+00:00"
 },
-"/nl/houtkachels/max-blank-kachels/max-blank-houtkachels/houtkachels-max-blank/houtkachel-max-blank-orange-s-5-8-kw": {
-"code": 200,
-"op": "2026-12-04T04:25:42+00:00"
-},
-"/fr/poeles-a-bois/poeles-max-blank/poeles-a-bois-max-blank/poeles-a-bois-max-blank/poele-a-bois-max-blank-orange-s-5-8-kw": {
-"code": 200,
-"op": "2026-12-04T04:25:42+00:00"
-},
-"/en/wood-stoves/max-blank-stoves/max-blank-wood-stoves/wood-stoves-max-blank/max-blank-orange-s-wood-stove-5-8-kw": {
-"code": 200,
-"op": "2026-12-04T04:25:42+00:00"
-},
 "/nl/rookgasafvoer/dubbelwandige-rookgasafvoer/inox-rvs/metaloterm-mf/t-stuk-90-dubbelwandig-inox-mf-reeks": {
 "code": 200,
 "op": "2026-12-05T12:04:57+00:00"
@@ -19229,11 +19205,11 @@
 },
 "/fr/systeme-d-evacuation-des-fumees/evacuation-concentrique-des-gaz-de-combustion/metaloterm-us/metaloterm-us/usb3010": {
 "code": 200,
-"op": "2026-12-03T02:28:43+00:00"
+"op": "2026-12-10T18:23:31+00:00"
 },
 "/en/flue-gas-venting-system/concentric-flue-gas-exhaust/metaloterm-us/metaloterm-us/usb3010": {
 "code": 200,
-"op": "2026-12-03T02:28:43+00:00"
+"op": "2026-12-10T18:23:31+00:00"
 },
 "/nl/schoorsteenveegmaterialen/schoorsteenveegsets-voor-boormachine/onderdelen-schoorsteenveegset/onderdelen-schoorsteenveegset/booradapter-voor-schouwstok-ø12-en-ø17": {
 "code": 200,
@@ -22426,18 +22402,6 @@
 "/en/flue-gas-venting-system/single-walled-flue-gas-exhaust/stainless-steel/stainless-steel-single-walled-ie-series/double-sleeve-with-transition-female-female": {
 "code": 200,
 "op": "2026-12-09T16:53:55+00:00"
-},
-"/nl/houtkachels/max-blank-kachels/max-blank-houtkachels/kachels-met-bakoven-en-kookkachels-max-blank/houtkachel-met-bakoven-max-blank-florenz-bf-8-kw": {
-"code": 302,
-"op": "2026-12-04T04:25:42+00:00"
-},
-"/fr/poeles-a-bois/poeles-max-blank/poeles-a-bois-max-blank/poeles-avec-four-et-cuisinieres-max-blank/poele-a-bois-avec-four-max-blank-florenz-bf-8-kw": {
-"code": 302,
-"op": "2026-12-04T04:25:42+00:00"
-},
-"/en/wood-stoves/max-blank-stoves/max-blank-wood-stoves/stoves-with-oven-and-cook-stoves-max-blank/max-blank-florenz-bf-wood-stove-with-baking-oven-8-kw": {
-"code": 302,
-"op": "2026-12-04T04:25:42+00:00"
 },
 "/nl/einhell-gereedschap/accessoires/boren-en-bits/doppensets/einhell-impact-doppenset-3-delig-m-case": {
 "code": 302,
@@ -25715,18 +25679,6 @@
 "code": 302,
 "op": "2026-12-04T04:25:42+00:00"
 },
-"/nl/houtkachels/max-blank-kachels/max-blank-houtkachels/kachels-met-bakoven-en-kookkachels-max-blank/houtkachel-met-bakoven-max-blank-atlanta-bf-8-kw": {
-"code": 302,
-"op": "2026-12-04T04:25:42+00:00"
-},
-"/fr/poeles-a-bois/poeles-max-blank/poeles-a-bois-max-blank/poeles-avec-four-et-cuisinieres-max-blank/poele-a-bois-avec-four-max-blank-atlanta-bf-8-kw": {
-"code": 302,
-"op": "2026-12-04T04:25:42+00:00"
-},
-"/en/wood-stoves/max-blank-stoves/max-blank-wood-stoves/stoves-with-oven-and-cook-stoves-max-blank/max-blank-atlanta-bf-wood-stove-with-baking-oven-8-kw": {
-"code": 302,
-"op": "2026-12-04T04:25:42+00:00"
-},
 "/nl/dakkappen/betonkappen/statische-zuiger-met-deksel/2-korte-rechte-zijden/statische-zuiger-met-deksel-7b-20-x-40-cm": {
 "code": 302,
 "op": "2026-12-04T04:25:42+00:00"
@@ -25750,42 +25702,6 @@
 "/en/einhell-tools/accessories/drill-and-screwdriver-accessories/drill-bit-sets/einhell-drill-bit-set-13-piece-drill-case": {
 "code": 302,
 "op": "2026-12-09T16:53:55+00:00"
-},
-"/nl/houtkachels/max-blank-kachels/max-blank-houtkachels/accumulatiekachels-max-blank/accumulatiekachel-max-blank-turin-sp-5-kw": {
-"code": 200,
-"op": "2026-12-04T04:25:42+00:00"
-},
-"/fr/poeles-a-bois/poeles-max-blank/poeles-a-bois-max-blank/poeles-a-accumulation-max-blank/poele-a-accumulation-max-blank-turin-sp-5-kw": {
-"code": 200,
-"op": "2026-12-04T04:25:42+00:00"
-},
-"/en/wood-stoves/max-blank-stoves/max-blank-wood-stoves/heat-storage-stoves-max-blank/max-blank-turin-sp-heat-storage-stove-5-kw": {
-"code": 200,
-"op": "2026-12-04T04:25:42+00:00"
-},
-"/nl/houtkachels/max-blank-kachels/max-blank-houtkachels/accumulatiekachels-max-blank/accumulatiekachel-max-blank-dijon-l-8-6-kw": {
-"code": 200,
-"op": "2026-12-04T04:25:42+00:00"
-},
-"/fr/poeles-a-bois/poeles-max-blank/poeles-a-bois-max-blank/poeles-a-accumulation-max-blank/poele-a-accumulation-max-blank-dijon-l-8-6-kw": {
-"code": 200,
-"op": "2026-12-04T04:25:42+00:00"
-},
-"/en/wood-stoves/max-blank-stoves/max-blank-wood-stoves/heat-storage-stoves-max-blank/max-blank-dijon-l-heat-storage-stove-8-6-kw": {
-"code": 200,
-"op": "2026-12-04T04:25:42+00:00"
-},
-"/nl/houtkachels/max-blank-kachels/max-blank-inzethaarden/inzethaarden-max-blank/inzethaard-max-blank-ke-1-okofire-am-7-5-kw": {
-"code": 200,
-"op": "2026-12-05T12:04:57+00:00"
-},
-"/fr/poeles-a-bois/poeles-max-blank/foyers-encastrables-max-blank/foyers-encastrables-max-blank/foyer-encastrable-max-blank-ke-1-okofire-am-7-5-kw": {
-"code": 200,
-"op": "2026-12-05T12:04:57+00:00"
-},
-"/en/wood-stoves/max-blank-stoves/max-blank-fireplace-inserts/fireplace-inserts-max-blank/max-blank-ke-1-okofire-am-fireplace-insert-7-5-kw": {
-"code": 200,
-"op": "2026-12-05T12:04:57+00:00"
 },
 "/nl/houtkachels/max-blank-kachels/max-blank-houtkachels/kachels-met-bakoven-en-kookkachels-max-blank/kookkachel-op-hout-max-blank-atlanta-cook-7-9-kw": {
 "code": 302,
@@ -25811,54 +25727,6 @@
 "code": 200,
 "op": "2026-12-04T04:25:42+00:00"
 },
-"/nl/houtkachels/max-blank-kachels/max-blank-inzethaarden/inzethaarden-max-blank/inzethaard-max-blank-ke-1-sinnergie-am-7-5-kw": {
-"code": 200,
-"op": "2026-12-05T12:04:57+00:00"
-},
-"/fr/poeles-a-bois/poeles-max-blank/foyers-encastrables-max-blank/foyers-encastrables-max-blank/foyer-encastrable-max-blank-ke-1-sinnergie-am-7-5-kw": {
-"code": 200,
-"op": "2026-12-05T12:04:57+00:00"
-},
-"/en/wood-stoves/max-blank-stoves/max-blank-fireplace-inserts/fireplace-inserts-max-blank/max-blank-ke-1-sinnergie-am-fireplace-insert-7-5-kw": {
-"code": 200,
-"op": "2026-12-05T12:04:57+00:00"
-},
-"/nl/houtkachels/max-blank-kachels/max-blank-houtkachels/accumulatiekachels-max-blank/accumulatiekachel-max-blank-erfurt-sp-5-9-kw": {
-"code": 200,
-"op": "2026-12-04T04:25:42+00:00"
-},
-"/fr/poeles-a-bois/poeles-max-blank/poeles-a-bois-max-blank/poeles-a-accumulation-max-blank/poele-a-accumulation-max-blank-erfurt-sp-5-9-kw": {
-"code": 200,
-"op": "2026-12-04T04:25:42+00:00"
-},
-"/en/wood-stoves/max-blank-stoves/max-blank-wood-stoves/heat-storage-stoves-max-blank/max-blank-erfurt-sp-heat-storage-stove-5-9-kw": {
-"code": 200,
-"op": "2026-12-04T04:25:42+00:00"
-},
-"/nl/houtkachels/max-blank-kachels/max-blank-inzethaarden/inzethaarden-max-blank/inzethaard-max-blank-ke-1-sinnergie-7-5-kw": {
-"code": 200,
-"op": "2026-12-05T12:04:57+00:00"
-},
-"/fr/poeles-a-bois/poeles-max-blank/foyers-encastrables-max-blank/foyers-encastrables-max-blank/foyer-encastrable-max-blank-ke-1-sinnergie-7-5-kw": {
-"code": 200,
-"op": "2026-12-05T12:04:57+00:00"
-},
-"/en/wood-stoves/max-blank-stoves/max-blank-fireplace-inserts/fireplace-inserts-max-blank/max-blank-ke-1-sinnergie-fireplace-insert-7-5-kw": {
-"code": 200,
-"op": "2026-12-05T12:04:57+00:00"
-},
-"/nl/houtkachels/max-blank-kachels/max-blank-houtkachels/accumulatiekachels-max-blank/accumulatiekachel-max-blank-rio-sp-7-9-kw": {
-"code": 200,
-"op": "2026-12-04T04:25:42+00:00"
-},
-"/fr/poeles-a-bois/poeles-max-blank/poeles-a-bois-max-blank/poeles-a-accumulation-max-blank/poele-a-accumulation-max-blank-rio-sp-7-9-kw": {
-"code": 200,
-"op": "2026-12-04T04:25:42+00:00"
-},
-"/en/wood-stoves/max-blank-stoves/max-blank-wood-stoves/heat-storage-stoves-max-blank/max-blank-rio-sp-heat-storage-stove-7-9-kw": {
-"code": 200,
-"op": "2026-12-04T04:25:42+00:00"
-},
 "/nl/stofzuigers-en-toebehoren/onderdelen-accessoires/onderdelen/onderdelen/wartel-38-mm": {
 "code": 302,
 "op": "2026-12-09T16:53:55+00:00"
@@ -25871,30 +25739,6 @@
 "code": 302,
 "op": "2026-12-09T16:53:55+00:00"
 },
-"/nl/houtkachels/max-blank-kachels/max-blank-inzethaarden/inzethaarden-max-blank/inzethaard-max-blank-ke-12-am-7-5-kw": {
-"code": 200,
-"op": "2026-12-05T12:04:57+00:00"
-},
-"/fr/poeles-a-bois/poeles-max-blank/foyers-encastrables-max-blank/foyers-encastrables-max-blank/foyer-encastrable-max-blank-ke-12-am-7-5-kw": {
-"code": 200,
-"op": "2026-12-05T12:04:57+00:00"
-},
-"/en/wood-stoves/max-blank-stoves/max-blank-fireplace-inserts/fireplace-inserts-max-blank/max-blank-ke-12-am-fireplace-insert-7-5-kw": {
-"code": 200,
-"op": "2026-12-05T12:04:57+00:00"
-},
-"/nl/houtkachels/max-blank-kachels/max-blank-houtkachels/kachels-met-bakoven-en-kookkachels-max-blank/houtkachel-met-bakoven-max-blank-bamberg-bf-8-kw": {
-"code": 200,
-"op": "2026-12-04T04:25:42+00:00"
-},
-"/fr/poeles-a-bois/poeles-max-blank/poeles-a-bois-max-blank/poeles-avec-four-et-cuisinieres-max-blank/poele-a-bois-avec-four-max-blank-bamberg-bf-8-kw": {
-"code": 200,
-"op": "2026-12-04T04:25:42+00:00"
-},
-"/en/wood-stoves/max-blank-stoves/max-blank-wood-stoves/stoves-with-oven-and-cook-stoves-max-blank/max-blank-bamberg-bf-wood-stove-with-baking-oven-8-kw": {
-"code": 200,
-"op": "2026-12-04T04:25:42+00:00"
-},
 "/nl/houtkachels/max-blank-kachels/max-blank-houtkachels/houtkachels-max-blank/houtkachel-max-blank-lyon-l-5-kw": {
 "code": 200,
 "op": "2026-12-04T04:25:42+00:00"
@@ -25904,30 +25748,6 @@
 "op": "2026-12-04T04:25:42+00:00"
 },
 "/en/wood-stoves/max-blank-stoves/max-blank-wood-stoves/wood-stoves-max-blank/max-blank-lyon-l-wood-stove-5-kw": {
-"code": 200,
-"op": "2026-12-04T04:25:42+00:00"
-},
-"/nl/houtkachels/max-blank-kachels/max-blank-houtkachels/kachels-met-bakoven-en-kookkachels-max-blank/kookkachel-op-hout-max-blank-odin-cook-8-2-kw": {
-"code": 200,
-"op": "2026-12-04T04:25:42+00:00"
-},
-"/fr/poeles-a-bois/poeles-max-blank/poeles-a-bois-max-blank/poeles-avec-four-et-cuisinieres-max-blank/cuisiniere-a-bois-max-blank-odin-cook-8-2-kw": {
-"code": 200,
-"op": "2026-12-04T04:25:42+00:00"
-},
-"/en/wood-stoves/max-blank-stoves/max-blank-wood-stoves/stoves-with-oven-and-cook-stoves-max-blank/max-blank-odin-cook-wood-burning-cook-stove-8-2-kw": {
-"code": 200,
-"op": "2026-12-04T04:25:42+00:00"
-},
-"/nl/houtkachels/max-blank-kachels/max-blank-houtkachels/houtkachels-max-blank/houtkachel-max-blank-lyon-s-5-kw": {
-"code": 200,
-"op": "2026-12-04T04:25:42+00:00"
-},
-"/fr/poeles-a-bois/poeles-max-blank/poeles-a-bois-max-blank/poeles-a-bois-max-blank/poele-a-bois-max-blank-lyon-s-5-kw": {
-"code": 200,
-"op": "2026-12-04T04:25:42+00:00"
-},
-"/en/wood-stoves/max-blank-stoves/max-blank-wood-stoves/wood-stoves-max-blank/max-blank-lyon-s-wood-stove-5-kw": {
 "code": 200,
 "op": "2026-12-04T04:25:42+00:00"
 },
@@ -25943,42 +25763,6 @@
 "code": 302,
 "op": "2026-12-05T12:04:57+00:00"
 },
-"/nl/houtkachels/max-blank-kachels/max-blank-houtkachels/houtkachels-max-blank/houtkachel-max-blank-toulouse-s-7-9-kw": {
-"code": 200,
-"op": "2026-12-04T04:25:42+00:00"
-},
-"/fr/poeles-a-bois/poeles-max-blank/poeles-a-bois-max-blank/poeles-a-bois-max-blank/poele-a-bois-max-blank-toulouse-s-7-9-kw": {
-"code": 200,
-"op": "2026-12-04T04:25:42+00:00"
-},
-"/en/wood-stoves/max-blank-stoves/max-blank-wood-stoves/wood-stoves-max-blank/max-blank-toulouse-s-wood-stove-7-9-kw": {
-"code": 200,
-"op": "2026-12-04T04:25:42+00:00"
-},
-"/nl/houtkachels/max-blank-kachels/max-blank-inzethaarden/inzethaarden-max-blank/inzethaard-max-blank-ke-11-am-7-5-kw": {
-"code": 200,
-"op": "2026-12-05T12:04:57+00:00"
-},
-"/fr/poeles-a-bois/poeles-max-blank/foyers-encastrables-max-blank/foyers-encastrables-max-blank/foyer-encastrable-max-blank-ke-11-am-7-5-kw": {
-"code": 200,
-"op": "2026-12-05T12:04:57+00:00"
-},
-"/en/wood-stoves/max-blank-stoves/max-blank-fireplace-inserts/fireplace-inserts-max-blank/max-blank-ke-11-am-fireplace-insert-7-5-kw": {
-"code": 200,
-"op": "2026-12-05T12:04:57+00:00"
-},
-"/nl/houtkachels/max-blank-kachels/max-blank-houtkachels/houtkachels-max-blank/houtkachel-max-blank-dijon-s-8-6-kw": {
-"code": 200,
-"op": "2026-12-04T04:25:42+00:00"
-},
-"/fr/poeles-a-bois/poeles-max-blank/poeles-a-bois-max-blank/poeles-a-bois-max-blank/poele-a-bois-max-blank-dijon-s-8-6-kw": {
-"code": 200,
-"op": "2026-12-04T04:25:42+00:00"
-},
-"/en/wood-stoves/max-blank-stoves/max-blank-wood-stoves/wood-stoves-max-blank/max-blank-dijon-s-wood-stove-8-6-kw": {
-"code": 200,
-"op": "2026-12-04T04:25:42+00:00"
-},
 "/nl/houtkachels/max-blank-kachels/max-blank-houtkachels/accumulatiekachels-max-blank/accumulatiekachel-max-blank-odin-sp-7-7-kw": {
 "code": 200,
 "op": "2026-12-04T04:25:42+00:00"
@@ -25988,126 +25772,6 @@
 "op": "2026-12-04T04:25:42+00:00"
 },
 "/en/wood-stoves/max-blank-stoves/max-blank-wood-stoves/heat-storage-stoves-max-blank/max-blank-odin-sp-heat-storage-stove-7-7-kw": {
-"code": 200,
-"op": "2026-12-04T04:25:42+00:00"
-},
-"/nl/houtkachels/max-blank-kachels/max-blank-houtkachels/houtkachels-max-blank/houtkachel-max-blank-lille-iv-7-9-kw": {
-"code": 200,
-"op": "2026-12-04T04:25:42+00:00"
-},
-"/fr/poeles-a-bois/poeles-max-blank/poeles-a-bois-max-blank/poeles-a-bois-max-blank/poele-a-bois-max-blank-lille-iv-7-9-kw": {
-"code": 200,
-"op": "2026-12-04T04:25:42+00:00"
-},
-"/en/wood-stoves/max-blank-stoves/max-blank-wood-stoves/wood-stoves-max-blank/max-blank-lille-iv-wood-stove-7-9-kw": {
-"code": 200,
-"op": "2026-12-04T04:25:42+00:00"
-},
-"/nl/houtkachels/max-blank-kachels/max-blank-houtkachels/houtkachels-max-blank/houtkachel-max-blank-toulon-ii-7-9-kw": {
-"code": 200,
-"op": "2026-12-04T04:25:42+00:00"
-},
-"/fr/poeles-a-bois/poeles-max-blank/poeles-a-bois-max-blank/poeles-a-bois-max-blank/poele-a-bois-max-blank-toulon-ii-7-9-kw": {
-"code": 200,
-"op": "2026-12-04T04:25:42+00:00"
-},
-"/en/wood-stoves/max-blank-stoves/max-blank-wood-stoves/wood-stoves-max-blank/max-blank-toulon-ii-wood-stove-7-9-kw": {
-"code": 200,
-"op": "2026-12-04T04:25:42+00:00"
-},
-"/nl/houtkachels/max-blank-kachels/max-blank-houtkachels/houtkachels-max-blank/houtkachel-max-blank-andorra-8-6-kw": {
-"code": 200,
-"op": "2026-12-04T04:25:42+00:00"
-},
-"/fr/poeles-a-bois/poeles-max-blank/poeles-a-bois-max-blank/poeles-a-bois-max-blank/poele-a-bois-max-blank-andorra-8-6-kw": {
-"code": 200,
-"op": "2026-12-04T04:25:42+00:00"
-},
-"/en/wood-stoves/max-blank-stoves/max-blank-wood-stoves/wood-stoves-max-blank/max-blank-andorra-wood-stove-8-6-kw": {
-"code": 200,
-"op": "2026-12-04T04:25:42+00:00"
-},
-"/nl/houtkachels/max-blank-kachels/max-blank-houtkachels/accumulatiekachels-max-blank/accumulatiekachel-max-blank-stratos-m-7-9-kw": {
-"code": 200,
-"op": "2026-12-04T04:25:42+00:00"
-},
-"/fr/poeles-a-bois/poeles-max-blank/poeles-a-bois-max-blank/poeles-a-accumulation-max-blank/poele-a-accumulation-max-blank-stratos-m-7-9-kw": {
-"code": 200,
-"op": "2026-12-04T04:25:42+00:00"
-},
-"/en/wood-stoves/max-blank-stoves/max-blank-wood-stoves/heat-storage-stoves-max-blank/max-blank-stratos-m-heat-storage-stove-7-9-kw": {
-"code": 200,
-"op": "2026-12-04T04:25:42+00:00"
-},
-"/nl/houtkachels/max-blank-kachels/max-blank-houtkachels/houtkachels-max-blank/houtkachel-max-blank-rio-s-6-5-kw": {
-"code": 200,
-"op": "2026-12-04T04:25:42+00:00"
-},
-"/fr/poeles-a-bois/poeles-max-blank/poeles-a-bois-max-blank/poeles-a-bois-max-blank/poele-a-bois-max-blank-rio-s-6-5-kw": {
-"code": 200,
-"op": "2026-12-04T04:25:42+00:00"
-},
-"/en/wood-stoves/max-blank-stoves/max-blank-wood-stoves/wood-stoves-max-blank/max-blank-rio-s-wood-stove-6-5-kw": {
-"code": 200,
-"op": "2026-12-04T04:25:42+00:00"
-},
-"/nl/houtkachels/max-blank-kachels/max-blank-houtkachels/accumulatiekachels-max-blank/accumulatiekachel-max-blank-orange-sp-5-8-kw": {
-"code": 200,
-"op": "2026-12-04T04:25:42+00:00"
-},
-"/fr/poeles-a-bois/poeles-max-blank/poeles-a-bois-max-blank/poeles-a-accumulation-max-blank/poele-a-accumulation-max-blank-orange-sp-5-8-kw": {
-"code": 200,
-"op": "2026-12-04T04:25:42+00:00"
-},
-"/en/wood-stoves/max-blank-stoves/max-blank-wood-stoves/heat-storage-stoves-max-blank/max-blank-orange-sp-heat-storage-stove-5-8-kw": {
-"code": 200,
-"op": "2026-12-04T04:25:42+00:00"
-},
-"/nl/houtkachels/max-blank-kachels/max-blank-houtkachels/houtkachels-max-blank/houtkachel-max-blank-turin-s-5-kw": {
-"code": 200,
-"op": "2026-12-04T04:25:42+00:00"
-},
-"/fr/poeles-a-bois/poeles-max-blank/poeles-a-bois-max-blank/poeles-a-bois-max-blank/poele-a-bois-max-blank-turin-s-5-kw": {
-"code": 200,
-"op": "2026-12-04T04:25:42+00:00"
-},
-"/en/wood-stoves/max-blank-stoves/max-blank-wood-stoves/wood-stoves-max-blank/max-blank-turin-s-wood-stove-5-kw": {
-"code": 200,
-"op": "2026-12-04T04:25:42+00:00"
-},
-"/nl/houtkachels/max-blank-kachels/max-blank-gaskachel/max-blank-gaskachel/gaskachel-max-blank-rio-s-gas-8-2-kw": {
-"code": 200,
-"op": "2026-12-04T04:25:42+00:00"
-},
-"/fr/poeles-a-bois/poeles-max-blank/poele-a-gaz-max-blank/poele-a-gaz-max-blank/poele-a-gaz-max-blank-rio-s-gas-8-2-kw": {
-"code": 200,
-"op": "2026-12-04T04:25:42+00:00"
-},
-"/en/wood-stoves/max-blank-stoves/max-blank-gas-stove/max-blank-gas-stove/max-blank-rio-s-gas-gas-stove-8-2-kw": {
-"code": 200,
-"op": "2026-12-04T04:25:42+00:00"
-},
-"/nl/houtkachels/max-blank-kachels/max-blank-houtkachels/kachels-met-bakoven-en-kookkachels-max-blank/houtkachel-met-bakoven-max-blank-turin-bf-5-kw": {
-"code": 200,
-"op": "2026-12-04T04:25:42+00:00"
-},
-"/fr/poeles-a-bois/poeles-max-blank/poeles-a-bois-max-blank/poeles-avec-four-et-cuisinieres-max-blank/poele-a-bois-avec-four-max-blank-turin-bf-5-kw": {
-"code": 200,
-"op": "2026-12-04T04:25:42+00:00"
-},
-"/en/wood-stoves/max-blank-stoves/max-blank-wood-stoves/stoves-with-oven-and-cook-stoves-max-blank/max-blank-turin-bf-wood-stove-with-baking-oven-5-kw": {
-"code": 200,
-"op": "2026-12-04T04:25:42+00:00"
-},
-"/nl/houtkachels/max-blank-kachels/max-blank-houtkachels/kachels-met-warmhoudvak-max-blank/houtkachel-met-warmhoudvak-max-blank-rio-wf-7-9-kw": {
-"code": 200,
-"op": "2026-12-04T04:25:42+00:00"
-},
-"/fr/poeles-a-bois/poeles-max-blank/poeles-a-bois-max-blank/poeles-avec-chauffe-plats-max-blank/poele-a-bois-avec-chauffe-plats-max-blank-rio-wf-7-9-kw": {
-"code": 200,
-"op": "2026-12-04T04:25:42+00:00"
-},
-"/en/wood-stoves/max-blank-stoves/max-blank-wood-stoves/stoves-with-warming-compartment-max-blank/max-blank-rio-wf-wood-stove-with-warming-compartment-7-9-kw": {
 "code": 200,
 "op": "2026-12-04T04:25:42+00:00"
 },
@@ -26123,75 +25787,15 @@
 "code": 200,
 "op": "2026-12-04T04:25:42+00:00"
 },
-"/nl/houtkachels/max-blank-kachels/max-blank-houtkachels/kachels-met-warmhoudvak-max-blank/houtkachel-met-warmhoudvak-max-blank-toulouse-wf-7-9-kw": {
+"/nl/houtkachels/max-blank-kachels/max-blank-houtkachels/kachels-met-bakoven-en-kookkachels-max-blank/houtkachel-met-bakoven-max-blank-nurnberg-bf-8-kw": {
 "code": 200,
 "op": "2026-12-04T04:25:42+00:00"
 },
-"/fr/poeles-a-bois/poeles-max-blank/poeles-a-bois-max-blank/poeles-avec-chauffe-plats-max-blank/poele-a-bois-avec-chauffe-plats-max-blank-toulouse-wf-7-9-kw": {
+"/fr/poeles-a-bois/poeles-max-blank/poeles-a-bois-max-blank/poeles-avec-four-et-cuisinieres-max-blank/poele-a-bois-avec-four-max-blank-nurnberg-bf-8-kw": {
 "code": 200,
 "op": "2026-12-04T04:25:42+00:00"
 },
-"/en/wood-stoves/max-blank-stoves/max-blank-wood-stoves/stoves-with-warming-compartment-max-blank/max-blank-toulouse-wf-wood-stove-with-warming-compartment-7-9-kw": {
-"code": 200,
-"op": "2026-12-04T04:25:42+00:00"
-},
-"/nl/houtkachels/max-blank-kachels/max-blank-houtkachels/houtkachels-max-blank/houtkachel-max-blank-nimes-l-5-1-kw": {
-"code": 200,
-"op": "2026-12-04T04:25:42+00:00"
-},
-"/fr/poeles-a-bois/poeles-max-blank/poeles-a-bois-max-blank/poeles-a-bois-max-blank/poele-a-bois-max-blank-nimes-l-5-1-kw": {
-"code": 200,
-"op": "2026-12-04T04:25:42+00:00"
-},
-"/en/wood-stoves/max-blank-stoves/max-blank-wood-stoves/wood-stoves-max-blank/max-blank-nimes-l-wood-stove-5-1-kw": {
-"code": 200,
-"op": "2026-12-04T04:25:42+00:00"
-},
-"/nl/houtkachels/max-blank-kachels/max-blank-houtkachels/accumulatiekachels-max-blank/accumulatiekachel-max-blank-toulouse-sp-7-9-kw": {
-"code": 200,
-"op": "2026-12-04T04:25:42+00:00"
-},
-"/fr/poeles-a-bois/poeles-max-blank/poeles-a-bois-max-blank/poeles-a-accumulation-max-blank/poele-a-accumulation-max-blank-toulouse-sp-7-9-kw": {
-"code": 200,
-"op": "2026-12-04T04:25:42+00:00"
-},
-"/en/wood-stoves/max-blank-stoves/max-blank-wood-stoves/heat-storage-stoves-max-blank/max-blank-toulouse-sp-heat-storage-stove-7-9-kw": {
-"code": 200,
-"op": "2026-12-04T04:25:42+00:00"
-},
-"/nl/houtkachels/max-blank-kachels/max-blank-houtkachels/accumulatiekachels-max-blank/accumulatiekachel-max-blank-munchen-10-1-kw": {
-"code": 200,
-"op": "2026-12-04T04:25:42+00:00"
-},
-"/fr/poeles-a-bois/poeles-max-blank/poeles-a-bois-max-blank/poeles-a-accumulation-max-blank/poele-a-accumulation-max-blank-munchen-10-1-kw": {
-"code": 200,
-"op": "2026-12-04T04:25:42+00:00"
-},
-"/en/wood-stoves/max-blank-stoves/max-blank-wood-stoves/heat-storage-stoves-max-blank/max-blank-munchen-heat-storage-stove-10-1-kw": {
-"code": 200,
-"op": "2026-12-04T04:25:42+00:00"
-},
-"/nl/houtkachels/max-blank-kachels/max-blank-houtkachels/houtkachels-max-blank/houtkachel-max-blank-bonn-7-9-kw": {
-"code": 200,
-"op": "2026-12-04T04:25:42+00:00"
-},
-"/fr/poeles-a-bois/poeles-max-blank/poeles-a-bois-max-blank/poeles-a-bois-max-blank/poele-a-bois-max-blank-bonn-7-9-kw": {
-"code": 200,
-"op": "2026-12-04T04:25:42+00:00"
-},
-"/en/wood-stoves/max-blank-stoves/max-blank-wood-stoves/wood-stoves-max-blank/max-blank-bonn-wood-stove-7-9-kw": {
-"code": 200,
-"op": "2026-12-04T04:25:42+00:00"
-},
-"/nl/houtkachels/max-blank-kachels/max-blank-houtkachels/houtkachels-max-blank/houtkachel-max-blank-lille-basic-7-9-kw": {
-"code": 200,
-"op": "2026-12-04T04:25:42+00:00"
-},
-"/fr/poeles-a-bois/poeles-max-blank/poeles-a-bois-max-blank/poeles-a-bois-max-blank/poele-a-bois-max-blank-lille-basic-7-9-kw": {
-"code": 200,
-"op": "2026-12-04T04:25:42+00:00"
-},
-"/en/wood-stoves/max-blank-stoves/max-blank-wood-stoves/wood-stoves-max-blank/max-blank-lille-basic-wood-stove-7-9-kw": {
+"/en/wood-stoves/max-blank-stoves/max-blank-wood-stoves/stoves-with-oven-and-cook-stoves-max-blank/max-blank-nurnberg-bf-wood-stove-with-baking-oven-8-kw": {
 "code": 200,
 "op": "2026-12-04T04:25:42+00:00"
 },
@@ -26207,17 +25811,77 @@
 "code": 200,
 "op": "2026-12-04T04:25:42+00:00"
 },
-"/nl/houtkachels/max-blank-kachels/max-blank-houtkachels/accumulatiekachels-max-blank/accumulatiekachel-max-blank-dijon-kamerhoog-8-6-kw": {
+"/nl/houtkachels/max-blank-kachels/max-blank-inzethaarden/inzethaarden-max-blank/inzethaard-max-blank-ke-11-am-7-5-kw": {
+"code": 200,
+"op": "2026-12-05T12:04:57+00:00"
+},
+"/fr/poeles-a-bois/poeles-max-blank/foyers-encastrables-max-blank/foyers-encastrables-max-blank/foyer-encastrable-max-blank-ke-11-am-7-5-kw": {
+"code": 200,
+"op": "2026-12-05T12:04:57+00:00"
+},
+"/en/wood-stoves/max-blank-stoves/max-blank-fireplace-inserts/fireplace-inserts-max-blank/max-blank-ke-11-am-fireplace-insert-7-5-kw": {
+"code": 200,
+"op": "2026-12-05T12:04:57+00:00"
+},
+"/nl/houtkachels/max-blank-kachels/max-blank-inzethaarden/inzethaarden-max-blank/inzethaard-max-blank-ke-1-sinnergie-7-5-kw": {
+"code": 200,
+"op": "2026-12-05T12:04:57+00:00"
+},
+"/fr/poeles-a-bois/poeles-max-blank/foyers-encastrables-max-blank/foyers-encastrables-max-blank/foyer-encastrable-max-blank-ke-1-sinnergie-7-5-kw": {
+"code": 200,
+"op": "2026-12-05T12:04:57+00:00"
+},
+"/en/wood-stoves/max-blank-stoves/max-blank-fireplace-inserts/fireplace-inserts-max-blank/max-blank-ke-1-sinnergie-fireplace-insert-7-5-kw": {
+"code": 200,
+"op": "2026-12-05T12:04:57+00:00"
+},
+"/nl/houtkachels/max-blank-kachels/max-blank-houtkachels/houtkachels-max-blank/houtkachel-max-blank-lyon-s-5-kw": {
 "code": 200,
 "op": "2026-12-04T04:25:42+00:00"
 },
-"/fr/poeles-a-bois/poeles-max-blank/poeles-a-bois-max-blank/poeles-a-accumulation-max-blank/poele-a-accumulation-max-blank-dijon-toute-hauteur-8-6-kw": {
+"/fr/poeles-a-bois/poeles-max-blank/poeles-a-bois-max-blank/poeles-a-bois-max-blank/poele-a-bois-max-blank-lyon-s-5-kw": {
 "code": 200,
 "op": "2026-12-04T04:25:42+00:00"
 },
-"/en/wood-stoves/max-blank-stoves/max-blank-wood-stoves/heat-storage-stoves-max-blank/max-blank-dijon-floor-to-ceiling-heat-storage-stove-8-6-kw": {
+"/en/wood-stoves/max-blank-stoves/max-blank-wood-stoves/wood-stoves-max-blank/max-blank-lyon-s-wood-stove-5-kw": {
 "code": 200,
 "op": "2026-12-04T04:25:42+00:00"
+},
+"/nl/houtkachels/max-blank-kachels/max-blank-houtkachels/accumulatiekachels-max-blank/accumulatiekachel-max-blank-toulouse-sp-7-9-kw": {
+"code": 200,
+"op": "2026-12-04T04:25:42+00:00"
+},
+"/fr/poeles-a-bois/poeles-max-blank/poeles-a-bois-max-blank/poeles-a-accumulation-max-blank/poele-a-accumulation-max-blank-toulouse-sp-7-9-kw": {
+"code": 200,
+"op": "2026-12-04T04:25:42+00:00"
+},
+"/en/wood-stoves/max-blank-stoves/max-blank-wood-stoves/heat-storage-stoves-max-blank/max-blank-toulouse-sp-heat-storage-stove-7-9-kw": {
+"code": 200,
+"op": "2026-12-04T04:25:42+00:00"
+},
+"/nl/houtkachels/max-blank-kachels/max-blank-houtkachels/accumulatiekachels-max-blank/accumulatiekachel-max-blank-stratos-m-7-9-kw": {
+"code": 200,
+"op": "2026-12-04T04:25:42+00:00"
+},
+"/fr/poeles-a-bois/poeles-max-blank/poeles-a-bois-max-blank/poeles-a-accumulation-max-blank/poele-a-accumulation-max-blank-stratos-m-7-9-kw": {
+"code": 200,
+"op": "2026-12-04T04:25:42+00:00"
+},
+"/en/wood-stoves/max-blank-stoves/max-blank-wood-stoves/heat-storage-stoves-max-blank/max-blank-stratos-m-heat-storage-stove-7-9-kw": {
+"code": 200,
+"op": "2026-12-04T04:25:42+00:00"
+},
+"/nl/houtkachels/max-blank-kachels/max-blank-inzethaarden/inzethaarden-max-blank/inzethaard-max-blank-ke-12-am-7-5-kw": {
+"code": 200,
+"op": "2026-12-05T12:04:57+00:00"
+},
+"/fr/poeles-a-bois/poeles-max-blank/foyers-encastrables-max-blank/foyers-encastrables-max-blank/foyer-encastrable-max-blank-ke-12-am-7-5-kw": {
+"code": 200,
+"op": "2026-12-05T12:04:57+00:00"
+},
+"/en/wood-stoves/max-blank-stoves/max-blank-fireplace-inserts/fireplace-inserts-max-blank/max-blank-ke-12-am-fireplace-insert-7-5-kw": {
+"code": 200,
+"op": "2026-12-05T12:04:57+00:00"
 },
 "/nl/houtkachels/max-blank-kachels/max-blank-houtkachels/kachels-met-bakoven-en-kookkachels-max-blank/houtkachel-met-bakoven-max-blank-odin-bf-7-7-kw": {
 "code": 200,
@@ -26229,6 +25893,138 @@
 },
 "/en/wood-stoves/max-blank-stoves/max-blank-wood-stoves/stoves-with-oven-and-cook-stoves-max-blank/max-blank-odin-bf-wood-stove-with-baking-oven-7-7-kw": {
 "code": 200,
+"op": "2026-12-04T04:25:42+00:00"
+},
+"/nl/houtkachels/max-blank-kachels/max-blank-houtkachels/accumulatiekachels-max-blank/accumulatiekachel-max-blank-munchen-10-1-kw": {
+"code": 200,
+"op": "2026-12-04T04:25:42+00:00"
+},
+"/fr/poeles-a-bois/poeles-max-blank/poeles-a-bois-max-blank/poeles-a-accumulation-max-blank/poele-a-accumulation-max-blank-munchen-10-1-kw": {
+"code": 200,
+"op": "2026-12-04T04:25:42+00:00"
+},
+"/en/wood-stoves/max-blank-stoves/max-blank-wood-stoves/heat-storage-stoves-max-blank/max-blank-munchen-heat-storage-stove-10-1-kw": {
+"code": 200,
+"op": "2026-12-04T04:25:42+00:00"
+},
+"/nl/houtkachels/max-blank-kachels/max-blank-inzethaarden/inzethaarden-max-blank/inzethaard-max-blank-ke-1-okofire-am-7-5-kw": {
+"code": 200,
+"op": "2026-12-05T12:04:57+00:00"
+},
+"/fr/poeles-a-bois/poeles-max-blank/foyers-encastrables-max-blank/foyers-encastrables-max-blank/foyer-encastrable-max-blank-ke-1-okofire-am-7-5-kw": {
+"code": 200,
+"op": "2026-12-05T12:04:57+00:00"
+},
+"/en/wood-stoves/max-blank-stoves/max-blank-fireplace-inserts/fireplace-inserts-max-blank/max-blank-ke-1-okofire-am-fireplace-insert-7-5-kw": {
+"code": 200,
+"op": "2026-12-05T12:04:57+00:00"
+},
+"/nl/houtkachels/max-blank-kachels/max-blank-houtkachels/kachels-met-bakoven-en-kookkachels-max-blank/houtkachel-met-bakoven-max-blank-atlanta-bf-8-kw": {
+"code": 302,
+"op": "2026-12-04T04:25:42+00:00"
+},
+"/fr/poeles-a-bois/poeles-max-blank/poeles-a-bois-max-blank/poeles-avec-four-et-cuisinieres-max-blank/poele-a-bois-avec-four-max-blank-atlanta-bf-8-kw": {
+"code": 302,
+"op": "2026-12-04T04:25:42+00:00"
+},
+"/en/wood-stoves/max-blank-stoves/max-blank-wood-stoves/stoves-with-oven-and-cook-stoves-max-blank/max-blank-atlanta-bf-wood-stove-with-baking-oven-8-kw": {
+"code": 302,
+"op": "2026-12-04T04:25:42+00:00"
+},
+"/nl/houtkachels/max-blank-kachels/max-blank-houtkachels/houtkachels-max-blank/houtkachel-max-blank-odin-s-7-7-kw": {
+"code": 200,
+"op": "2026-12-04T04:25:42+00:00"
+},
+"/fr/poeles-a-bois/poeles-max-blank/poeles-a-bois-max-blank/poeles-a-bois-max-blank/poele-a-bois-max-blank-odin-s-7-7-kw": {
+"code": 200,
+"op": "2026-12-04T04:25:42+00:00"
+},
+"/en/wood-stoves/max-blank-stoves/max-blank-wood-stoves/wood-stoves-max-blank/max-blank-odin-s-wood-stove-7-7-kw": {
+"code": 200,
+"op": "2026-12-04T04:25:42+00:00"
+},
+"/nl/houtkachels/max-blank-kachels/max-blank-houtkachels/houtkachels-max-blank/houtkachel-max-blank-turin-s-5-kw": {
+"code": 200,
+"op": "2026-12-04T04:25:42+00:00"
+},
+"/fr/poeles-a-bois/poeles-max-blank/poeles-a-bois-max-blank/poeles-a-bois-max-blank/poele-a-bois-max-blank-turin-s-5-kw": {
+"code": 200,
+"op": "2026-12-04T04:25:42+00:00"
+},
+"/en/wood-stoves/max-blank-stoves/max-blank-wood-stoves/wood-stoves-max-blank/max-blank-turin-s-wood-stove-5-kw": {
+"code": 200,
+"op": "2026-12-04T04:25:42+00:00"
+},
+"/nl/houtkachels/max-blank-kachels/max-blank-houtkachels/houtkachels-max-blank/houtkachel-max-blank-toulouse-s-7-9-kw": {
+"code": 200,
+"op": "2026-12-04T04:25:42+00:00"
+},
+"/fr/poeles-a-bois/poeles-max-blank/poeles-a-bois-max-blank/poeles-a-bois-max-blank/poele-a-bois-max-blank-toulouse-s-7-9-kw": {
+"code": 200,
+"op": "2026-12-04T04:25:42+00:00"
+},
+"/en/wood-stoves/max-blank-stoves/max-blank-wood-stoves/wood-stoves-max-blank/max-blank-toulouse-s-wood-stove-7-9-kw": {
+"code": 200,
+"op": "2026-12-04T04:25:42+00:00"
+},
+"/nl/houtkachels/max-blank-kachels/max-blank-houtkachels/houtkachels-max-blank/houtkachel-max-blank-lille-iv-7-9-kw": {
+"code": 200,
+"op": "2026-12-04T04:25:42+00:00"
+},
+"/fr/poeles-a-bois/poeles-max-blank/poeles-a-bois-max-blank/poeles-a-bois-max-blank/poele-a-bois-max-blank-lille-iv-7-9-kw": {
+"code": 200,
+"op": "2026-12-04T04:25:42+00:00"
+},
+"/en/wood-stoves/max-blank-stoves/max-blank-wood-stoves/wood-stoves-max-blank/max-blank-lille-iv-wood-stove-7-9-kw": {
+"code": 200,
+"op": "2026-12-04T04:25:42+00:00"
+},
+"/nl/houtkachels/max-blank-kachels/max-blank-inzethaarden/inzethaarden-max-blank/inzethaard-max-blank-ke-1-sinnergie-am-7-5-kw": {
+"code": 200,
+"op": "2026-12-05T12:04:57+00:00"
+},
+"/fr/poeles-a-bois/poeles-max-blank/foyers-encastrables-max-blank/foyers-encastrables-max-blank/foyer-encastrable-max-blank-ke-1-sinnergie-am-7-5-kw": {
+"code": 200,
+"op": "2026-12-05T12:04:57+00:00"
+},
+"/en/wood-stoves/max-blank-stoves/max-blank-fireplace-inserts/fireplace-inserts-max-blank/max-blank-ke-1-sinnergie-am-fireplace-insert-7-5-kw": {
+"code": 200,
+"op": "2026-12-05T12:04:57+00:00"
+},
+"/nl/houtkachels/max-blank-kachels/max-blank-houtkachels/houtkachels-max-blank/houtkachel-max-blank-orange-s-5-8-kw": {
+"code": 200,
+"op": "2026-12-04T04:25:42+00:00"
+},
+"/fr/poeles-a-bois/poeles-max-blank/poeles-a-bois-max-blank/poeles-a-bois-max-blank/poele-a-bois-max-blank-orange-s-5-8-kw": {
+"code": 200,
+"op": "2026-12-04T04:25:42+00:00"
+},
+"/en/wood-stoves/max-blank-stoves/max-blank-wood-stoves/wood-stoves-max-blank/max-blank-orange-s-wood-stove-5-8-kw": {
+"code": 200,
+"op": "2026-12-04T04:25:42+00:00"
+},
+"/nl/houtkachels/max-blank-kachels/max-blank-houtkachels/houtkachels-max-blank/houtkachel-max-blank-dijon-s-8-6-kw": {
+"code": 200,
+"op": "2026-12-04T04:25:42+00:00"
+},
+"/fr/poeles-a-bois/poeles-max-blank/poeles-a-bois-max-blank/poeles-a-bois-max-blank/poele-a-bois-max-blank-dijon-s-8-6-kw": {
+"code": 200,
+"op": "2026-12-04T04:25:42+00:00"
+},
+"/en/wood-stoves/max-blank-stoves/max-blank-wood-stoves/wood-stoves-max-blank/max-blank-dijon-s-wood-stove-8-6-kw": {
+"code": 200,
+"op": "2026-12-04T04:25:42+00:00"
+},
+"/nl/houtkachels/max-blank-kachels/max-blank-houtkachels/kachels-met-bakoven-en-kookkachels-max-blank/houtkachel-met-bakoven-max-blank-florenz-bf-8-kw": {
+"code": 302,
+"op": "2026-12-04T04:25:42+00:00"
+},
+"/fr/poeles-a-bois/poeles-max-blank/poeles-a-bois-max-blank/poeles-avec-four-et-cuisinieres-max-blank/poele-a-bois-avec-four-max-blank-florenz-bf-8-kw": {
+"code": 302,
+"op": "2026-12-04T04:25:42+00:00"
+},
+"/en/wood-stoves/max-blank-stoves/max-blank-wood-stoves/stoves-with-oven-and-cook-stoves-max-blank/max-blank-florenz-bf-wood-stove-with-baking-oven-8-kw": {
+"code": 302,
 "op": "2026-12-04T04:25:42+00:00"
 },
 "/nl/houtkachels/max-blank-kachels/max-blank-houtkachels/kachels-met-bakoven-en-kookkachels-max-blank/houtkachel-met-bakoven-max-blank-rio-bf-8-kw": {
@@ -26243,15 +26039,219 @@
 "code": 200,
 "op": "2026-12-04T04:25:42+00:00"
 },
-"/nl/houtkachels/max-blank-kachels/max-blank-houtkachels/kachels-met-bakoven-en-kookkachels-max-blank/houtkachel-met-bakoven-max-blank-nurnberg-bf-8-kw": {
+"/nl/houtkachels/max-blank-kachels/max-blank-gaskachel/max-blank-gaskachel/gaskachel-max-blank-rio-s-gas-8-2-kw": {
 "code": 200,
 "op": "2026-12-04T04:25:42+00:00"
 },
-"/fr/poeles-a-bois/poeles-max-blank/poeles-a-bois-max-blank/poeles-avec-four-et-cuisinieres-max-blank/poele-a-bois-avec-four-max-blank-nurnberg-bf-8-kw": {
+"/fr/poeles-a-bois/poeles-max-blank/poele-a-gaz-max-blank/poele-a-gaz-max-blank/poele-a-gaz-max-blank-rio-s-gas-8-2-kw": {
 "code": 200,
 "op": "2026-12-04T04:25:42+00:00"
 },
-"/en/wood-stoves/max-blank-stoves/max-blank-wood-stoves/stoves-with-oven-and-cook-stoves-max-blank/max-blank-nurnberg-bf-wood-stove-with-baking-oven-8-kw": {
+"/en/wood-stoves/max-blank-stoves/max-blank-gas-stove/max-blank-gas-stove/max-blank-rio-s-gas-gas-stove-8-2-kw": {
+"code": 200,
+"op": "2026-12-04T04:25:42+00:00"
+},
+"/nl/houtkachels/max-blank-kachels/max-blank-houtkachels/accumulatiekachels-max-blank/accumulatiekachel-max-blank-turin-sp-5-kw": {
+"code": 200,
+"op": "2026-12-04T04:25:42+00:00"
+},
+"/fr/poeles-a-bois/poeles-max-blank/poeles-a-bois-max-blank/poeles-a-accumulation-max-blank/poele-a-accumulation-max-blank-turin-sp-5-kw": {
+"code": 200,
+"op": "2026-12-04T04:25:42+00:00"
+},
+"/en/wood-stoves/max-blank-stoves/max-blank-wood-stoves/heat-storage-stoves-max-blank/max-blank-turin-sp-heat-storage-stove-5-kw": {
+"code": 200,
+"op": "2026-12-04T04:25:42+00:00"
+},
+"/nl/houtkachels/max-blank-kachels/max-blank-houtkachels/accumulatiekachels-max-blank/accumulatiekachel-max-blank-rio-sp-7-9-kw": {
+"code": 200,
+"op": "2026-12-04T04:25:42+00:00"
+},
+"/fr/poeles-a-bois/poeles-max-blank/poeles-a-bois-max-blank/poeles-a-accumulation-max-blank/poele-a-accumulation-max-blank-rio-sp-7-9-kw": {
+"code": 200,
+"op": "2026-12-04T04:25:42+00:00"
+},
+"/en/wood-stoves/max-blank-stoves/max-blank-wood-stoves/heat-storage-stoves-max-blank/max-blank-rio-sp-heat-storage-stove-7-9-kw": {
+"code": 200,
+"op": "2026-12-04T04:25:42+00:00"
+},
+"/nl/houtkachels/max-blank-kachels/max-blank-houtkachels/kachels-met-bakoven-en-kookkachels-max-blank/houtkachel-met-bakoven-max-blank-bamberg-bf-8-kw": {
+"code": 200,
+"op": "2026-12-04T04:25:42+00:00"
+},
+"/fr/poeles-a-bois/poeles-max-blank/poeles-a-bois-max-blank/poeles-avec-four-et-cuisinieres-max-blank/poele-a-bois-avec-four-max-blank-bamberg-bf-8-kw": {
+"code": 200,
+"op": "2026-12-04T04:25:42+00:00"
+},
+"/en/wood-stoves/max-blank-stoves/max-blank-wood-stoves/stoves-with-oven-and-cook-stoves-max-blank/max-blank-bamberg-bf-wood-stove-with-baking-oven-8-kw": {
+"code": 200,
+"op": "2026-12-04T04:25:42+00:00"
+},
+"/nl/houtkachels/max-blank-kachels/max-blank-houtkachels/houtkachels-max-blank/houtkachel-max-blank-andorra-8-6-kw": {
+"code": 200,
+"op": "2026-12-04T04:25:42+00:00"
+},
+"/fr/poeles-a-bois/poeles-max-blank/poeles-a-bois-max-blank/poeles-a-bois-max-blank/poele-a-bois-max-blank-andorra-8-6-kw": {
+"code": 200,
+"op": "2026-12-04T04:25:42+00:00"
+},
+"/en/wood-stoves/max-blank-stoves/max-blank-wood-stoves/wood-stoves-max-blank/max-blank-andorra-wood-stove-8-6-kw": {
+"code": 200,
+"op": "2026-12-04T04:25:42+00:00"
+},
+"/nl/houtkachels/max-blank-kachels/max-blank-houtkachels/houtkachels-max-blank/houtkachel-max-blank-lille-basic-7-9-kw": {
+"code": 200,
+"op": "2026-12-04T04:25:42+00:00"
+},
+"/fr/poeles-a-bois/poeles-max-blank/poeles-a-bois-max-blank/poeles-a-bois-max-blank/poele-a-bois-max-blank-lille-basic-7-9-kw": {
+"code": 200,
+"op": "2026-12-04T04:25:42+00:00"
+},
+"/en/wood-stoves/max-blank-stoves/max-blank-wood-stoves/wood-stoves-max-blank/max-blank-lille-basic-wood-stove-7-9-kw": {
+"code": 200,
+"op": "2026-12-04T04:25:42+00:00"
+},
+"/nl/houtkachels/max-blank-kachels/max-blank-houtkachels/houtkachels-max-blank/houtkachel-max-blank-toulon-ii-7-9-kw": {
+"code": 200,
+"op": "2026-12-04T04:25:42+00:00"
+},
+"/fr/poeles-a-bois/poeles-max-blank/poeles-a-bois-max-blank/poeles-a-bois-max-blank/poele-a-bois-max-blank-toulon-ii-7-9-kw": {
+"code": 200,
+"op": "2026-12-04T04:25:42+00:00"
+},
+"/en/wood-stoves/max-blank-stoves/max-blank-wood-stoves/wood-stoves-max-blank/max-blank-toulon-ii-wood-stove-7-9-kw": {
+"code": 200,
+"op": "2026-12-04T04:25:42+00:00"
+},
+"/nl/houtkachels/max-blank-kachels/max-blank-houtkachels/kachels-met-bakoven-en-kookkachels-max-blank/houtkachel-met-bakoven-max-blank-turin-bf-5-kw": {
+"code": 200,
+"op": "2026-12-04T04:25:42+00:00"
+},
+"/fr/poeles-a-bois/poeles-max-blank/poeles-a-bois-max-blank/poeles-avec-four-et-cuisinieres-max-blank/poele-a-bois-avec-four-max-blank-turin-bf-5-kw": {
+"code": 200,
+"op": "2026-12-04T04:25:42+00:00"
+},
+"/en/wood-stoves/max-blank-stoves/max-blank-wood-stoves/stoves-with-oven-and-cook-stoves-max-blank/max-blank-turin-bf-wood-stove-with-baking-oven-5-kw": {
+"code": 200,
+"op": "2026-12-04T04:25:42+00:00"
+},
+"/nl/houtkachels/max-blank-kachels/max-blank-houtkachels/houtkachels-max-blank/houtkachel-max-blank-rio-s-6-5-kw": {
+"code": 200,
+"op": "2026-12-04T04:25:42+00:00"
+},
+"/fr/poeles-a-bois/poeles-max-blank/poeles-a-bois-max-blank/poeles-a-bois-max-blank/poele-a-bois-max-blank-rio-s-6-5-kw": {
+"code": 200,
+"op": "2026-12-04T04:25:42+00:00"
+},
+"/en/wood-stoves/max-blank-stoves/max-blank-wood-stoves/wood-stoves-max-blank/max-blank-rio-s-wood-stove-6-5-kw": {
+"code": 200,
+"op": "2026-12-04T04:25:42+00:00"
+},
+"/nl/houtkachels/max-blank-kachels/max-blank-houtkachels/kachels-met-warmhoudvak-max-blank/houtkachel-met-warmhoudvak-max-blank-rio-wf-7-9-kw": {
+"code": 200,
+"op": "2026-12-04T04:25:42+00:00"
+},
+"/fr/poeles-a-bois/poeles-max-blank/poeles-a-bois-max-blank/poeles-avec-chauffe-plats-max-blank/poele-a-bois-avec-chauffe-plats-max-blank-rio-wf-7-9-kw": {
+"code": 200,
+"op": "2026-12-04T04:25:42+00:00"
+},
+"/en/wood-stoves/max-blank-stoves/max-blank-wood-stoves/stoves-with-warming-compartment-max-blank/max-blank-rio-wf-wood-stove-with-warming-compartment-7-9-kw": {
+"code": 200,
+"op": "2026-12-04T04:25:42+00:00"
+},
+"/nl/houtkachels/max-blank-kachels/max-blank-houtkachels/kachels-met-bakoven-en-kookkachels-max-blank/kookkachel-op-hout-max-blank-odin-cook-8-2-kw": {
+"code": 200,
+"op": "2026-12-04T04:25:42+00:00"
+},
+"/fr/poeles-a-bois/poeles-max-blank/poeles-a-bois-max-blank/poeles-avec-four-et-cuisinieres-max-blank/cuisiniere-a-bois-max-blank-odin-cook-8-2-kw": {
+"code": 200,
+"op": "2026-12-04T04:25:42+00:00"
+},
+"/en/wood-stoves/max-blank-stoves/max-blank-wood-stoves/stoves-with-oven-and-cook-stoves-max-blank/max-blank-odin-cook-wood-burning-cook-stove-8-2-kw": {
+"code": 200,
+"op": "2026-12-04T04:25:42+00:00"
+},
+"/nl/houtkachels/max-blank-kachels/max-blank-houtkachels/kachels-met-warmhoudvak-max-blank/houtkachel-met-warmhoudvak-max-blank-toulouse-wf-7-9-kw": {
+"code": 200,
+"op": "2026-12-04T04:25:42+00:00"
+},
+"/fr/poeles-a-bois/poeles-max-blank/poeles-a-bois-max-blank/poeles-avec-chauffe-plats-max-blank/poele-a-bois-avec-chauffe-plats-max-blank-toulouse-wf-7-9-kw": {
+"code": 200,
+"op": "2026-12-04T04:25:42+00:00"
+},
+"/en/wood-stoves/max-blank-stoves/max-blank-wood-stoves/stoves-with-warming-compartment-max-blank/max-blank-toulouse-wf-wood-stove-with-warming-compartment-7-9-kw": {
+"code": 200,
+"op": "2026-12-04T04:25:42+00:00"
+},
+"/nl/houtkachels/max-blank-kachels/max-blank-houtkachels/accumulatiekachels-max-blank/accumulatiekachel-max-blank-dijon-l-8-6-kw": {
+"code": 200,
+"op": "2026-12-04T04:25:42+00:00"
+},
+"/fr/poeles-a-bois/poeles-max-blank/poeles-a-bois-max-blank/poeles-a-accumulation-max-blank/poele-a-accumulation-max-blank-dijon-l-8-6-kw": {
+"code": 200,
+"op": "2026-12-04T04:25:42+00:00"
+},
+"/en/wood-stoves/max-blank-stoves/max-blank-wood-stoves/heat-storage-stoves-max-blank/max-blank-dijon-l-heat-storage-stove-8-6-kw": {
+"code": 200,
+"op": "2026-12-04T04:25:42+00:00"
+},
+"/nl/houtkachels/max-blank-kachels/max-blank-houtkachels/accumulatiekachels-max-blank/accumulatiekachel-max-blank-erfurt-sp-5-9-kw": {
+"code": 200,
+"op": "2026-12-04T04:25:42+00:00"
+},
+"/fr/poeles-a-bois/poeles-max-blank/poeles-a-bois-max-blank/poeles-a-accumulation-max-blank/poele-a-accumulation-max-blank-erfurt-sp-5-9-kw": {
+"code": 200,
+"op": "2026-12-04T04:25:42+00:00"
+},
+"/en/wood-stoves/max-blank-stoves/max-blank-wood-stoves/heat-storage-stoves-max-blank/max-blank-erfurt-sp-heat-storage-stove-5-9-kw": {
+"code": 200,
+"op": "2026-12-04T04:25:42+00:00"
+},
+"/nl/houtkachels/max-blank-kachels/max-blank-houtkachels/accumulatiekachels-max-blank/accumulatiekachel-max-blank-dijon-kamerhoog-8-6-kw": {
+"code": 200,
+"op": "2026-12-04T04:25:42+00:00"
+},
+"/fr/poeles-a-bois/poeles-max-blank/poeles-a-bois-max-blank/poeles-a-accumulation-max-blank/poele-a-accumulation-max-blank-dijon-toute-hauteur-8-6-kw": {
+"code": 200,
+"op": "2026-12-04T04:25:42+00:00"
+},
+"/en/wood-stoves/max-blank-stoves/max-blank-wood-stoves/heat-storage-stoves-max-blank/max-blank-dijon-floor-to-ceiling-heat-storage-stove-8-6-kw": {
+"code": 200,
+"op": "2026-12-04T04:25:42+00:00"
+},
+"/nl/houtkachels/max-blank-kachels/max-blank-houtkachels/accumulatiekachels-max-blank/accumulatiekachel-max-blank-orange-sp-5-8-kw": {
+"code": 200,
+"op": "2026-12-04T04:25:42+00:00"
+},
+"/fr/poeles-a-bois/poeles-max-blank/poeles-a-bois-max-blank/poeles-a-accumulation-max-blank/poele-a-accumulation-max-blank-orange-sp-5-8-kw": {
+"code": 200,
+"op": "2026-12-04T04:25:42+00:00"
+},
+"/en/wood-stoves/max-blank-stoves/max-blank-wood-stoves/heat-storage-stoves-max-blank/max-blank-orange-sp-heat-storage-stove-5-8-kw": {
+"code": 200,
+"op": "2026-12-04T04:25:42+00:00"
+},
+"/nl/houtkachels/max-blank-kachels/max-blank-houtkachels/houtkachels-max-blank/houtkachel-max-blank-nimes-l-5-1-kw": {
+"code": 200,
+"op": "2026-12-04T04:25:42+00:00"
+},
+"/fr/poeles-a-bois/poeles-max-blank/poeles-a-bois-max-blank/poeles-a-bois-max-blank/poele-a-bois-max-blank-nimes-l-5-1-kw": {
+"code": 200,
+"op": "2026-12-04T04:25:42+00:00"
+},
+"/en/wood-stoves/max-blank-stoves/max-blank-wood-stoves/wood-stoves-max-blank/max-blank-nimes-l-wood-stove-5-1-kw": {
+"code": 200,
+"op": "2026-12-04T04:25:42+00:00"
+},
+"/nl/houtkachels/max-blank-kachels/max-blank-houtkachels/houtkachels-max-blank/houtkachel-max-blank-bonn-7-9-kw": {
+"code": 200,
+"op": "2026-12-04T04:25:42+00:00"
+},
+"/fr/poeles-a-bois/poeles-max-blank/poeles-a-bois-max-blank/poeles-a-bois-max-blank/poele-a-bois-max-blank-bonn-7-9-kw": {
+"code": 200,
+"op": "2026-12-04T04:25:42+00:00"
+},
+"/en/wood-stoves/max-blank-stoves/max-blank-wood-stoves/wood-stoves-max-blank/max-blank-bonn-wood-stove-7-9-kw": {
 "code": 200,
 "op": "2026-12-04T04:25:42+00:00"
 },
