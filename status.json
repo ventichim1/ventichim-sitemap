@@ -28950,5 +28950,37 @@
 "/nl/hvac-pro-shop-of-ventichim": {
 "code": 200,
 "op": "2026-12-22T21:14:07+00:00"
+},
+"/nl/rookgasafvoer-vaillant": {
+"code": 200,
+"op": "2026-12-22T22:48:33+00:00"
+},
+"/nl/rookgasafvoer-viessmann": {
+"code": 200,
+"op": "2026-12-22T22:48:33+00:00"
+},
+"/nl/rookgasafvoer-buderus": {
+"code": 200,
+"op": "2026-12-22T22:48:33+00:00"
+},
+"/nl/rookgasafvoer-bosch": {
+"code": 200,
+"op": "2026-12-22T22:48:33+00:00"
+},
+"/nl/rookgasafvoer-remeha": {
+"code": 200,
+"op": "2026-12-22T22:48:33+00:00"
+},
+"/nl/rookgasafvoer-atag": {
+"code": 200,
+"op": "2026-12-22T22:48:33+00:00"
+},
+"/nl/rookgasafvoer-bulex": {
+"code": 200,
+"op": "2026-12-22T22:48:33+00:00"
+},
+"/nl/rookgasafvoer-intergas": {
+"code": 200,
+"op": "2026-12-22T22:48:33+00:00"
 }
 }
