@@ -73,6 +73,11 @@ def codeer(pad):
     return urllib.parse.quote(pad, safe="/%-._~!$&'()*+,;=:@")
 
 
+# Pagina's zonder menulink: Vendisto zet die niet in zijn eigen sitemap (22-12-2026).
+MERKGIDSEN = [f"/nl/{m}-rookkanaal" for m in (
+    "raab", "jeremias", "metaloterm", "ubbink", "burgerhout", "roccheggiani", "opsinox", "poujoulat")]
+
+
 def lees_bron(xml):
     """Geeft (groepen, losse) terug. groep = {taal: pad}, los = (pad, lastmod)."""
     groepen, losse = [], []
@@ -199,6 +204,7 @@ def main():
 
     xml = haal(BRON)
     groepen, losse = lees_bron(xml)
+    losse += [(p, "2026-12-22") for p in MERKGIDSEN if p not in {q for q, _ in losse}]
     print(f"bron: {len(groepen)} vertaalde pagina's, {len(losse)} losse pagina's")
     if len(groepen) < 1000:
         sys.exit("Te weinig pagina's in de Vendisto-sitemap; vorige versie blijft staan.")
