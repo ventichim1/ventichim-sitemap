@@ -75,7 +75,8 @@ def codeer(pad):
 
 # Pagina's zonder menulink: Vendisto zet die niet in zijn eigen sitemap (22-12-2026).
 MERKGIDSEN = [f"/nl/{m}-rookkanaal" for m in (
-    "raab", "jeremias", "metaloterm", "ubbink", "burgerhout", "roccheggiani", "opsinox", "poujoulat")] + ["/nl/hvac-pro-shop-of-ventichim"]
+    "raab", "jeremias", "metaloterm", "ubbink", "burgerhout", "roccheggiani", "opsinox", "poujoulat")] + ["/nl/hvac-pro-shop-of-ventichim"] + [f"/nl/rookgasafvoer-{m}" for m in (
+    "vaillant", "viessmann", "buderus", "bosch", "remeha", "atag", "bulex", "intergas")]
 
 
 def lees_bron(xml):
