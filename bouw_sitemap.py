@@ -98,8 +98,8 @@ def lees_bron(xml):
     return groepen, losse
 
 
-def status_van(pad):
-    """200 = bestaat. Vendisto stuurt een onbestaande pagina met 302 naar /Error/404."""
+def vraag(pad):
+    """(statuscode, pad waarnaar doorverwezen wordt of None)."""
 
     class GeenVolgen(urllib.request.HTTPRedirectHandler):
         def redirect_request(self, *a, **k):
@@ -109,11 +109,21 @@ def status_van(pad):
     req = urllib.request.Request(BE + codeer(pad), headers={"User-Agent": UA})
     try:
         with opener.open(req, timeout=60) as r:
-            return r.status
+            return r.status, None
     except urllib.error.HTTPError as e:
-        return e.code
+        naar = e.headers.get("Location")
+        return e.code, pad_van(urllib.parse.urljoin(req.full_url, naar)) if naar else None
     except Exception:
-        return 0  # netwerkfout: later opnieuw proberen
+        return 0, None  # netwerkfout: later opnieuw proberen
+
+
+def status_van(pad):
+    """(code, nieuw pad of None). Vendisto stuurt een onbestaande pagina met 302 naar /Error/404, maar een verhuisde
+    pagina met 302 naar haar nieuwe adres, terwijl de Vendisto-sitemap het oude adres blijft noemen (22-12-2026)."""
+    code, naar = vraag(pad)
+    if code in (301, 302) and naar and naar[:4] == pad[:4] and vraag(naar)[0] == 200:
+        return 200, naar
+    return code, None
 
 
 def controleer(paden, alles):
@@ -129,13 +139,31 @@ def controleer(paden, alles):
     print(f"status nakijken: {len(te_doen)} van {len(paden)} adressen", flush=True)
     # Een verbinding tegelijk: de webshop verdraagt geen parallelle crawl (07-11-2026).
     with concurrent.futures.ThreadPoolExecutor(max_workers=1) as pool:
-        for i, (p, code) in enumerate(zip(te_doen, pool.map(status_van, te_doen)), 1):
-            oud[p] = {"code": code, "op": nu.isoformat(timespec="seconds")}
+        for i, (p, (code, naar)) in enumerate(zip(te_doen, pool.map(status_van, te_doen)), 1):
+            oud[p] = {"code": code, "op": nu.isoformat(timespec="seconds"), **({"naar": naar} if naar else {})}
             if i % 500 == 0:
                 print(f"  {i}/{len(te_doen)}", flush=True)
     bewaard = {p: oud[p] for p in paden if p in oud}
     STATUS.write_text(json.dumps(bewaard, ensure_ascii=False, indent=0), encoding="utf-8")
-    return {p: v["code"] for p, v in bewaard.items()}
+    return {p: v["code"] for p, v in bewaard.items()}, {p: v["naar"] for p, v in bewaard.items() if v.get("naar")}
+
+
+def verhuis(groepen, losse, naar):
+    """Oude adressen door de nieuwe vervangen; elk adres hoogstens een keer, een pagina die niet verhuisde gaat voor."""
+    gezien, g2, l2 = set(), [], []
+    nieuw = lambda p: naar.get(p, p)
+    eerst = lambda p: not (urllib.parse.unquote(p) in gezien or gezien.add(urllib.parse.unquote(p)))
+    for g in sorted(groepen, key=lambda g: g["nl"] in naar):
+        if eerst(nieuw(g["nl"])):
+            g2.append({**g, **{t: nieuw(g[t]) for t in TALEN}})
+    for p, lm in sorted(losse, key=lambda x: x[0] in naar):
+        if eerst(nieuw(p)):
+            l2.append((nieuw(p), lm))
+    return g2, l2
+
+
+_g = lambda nl: {"nl": nl, "fr": "/fr/" + nl[4:], "en": "/en/" + nl[4:]}
+assert [g["nl"] for g in verhuis([_g("/nl/oud/a"), _g("/nl/b"), _g("/nl/oud/b"), _g("/nl/ouder/a")], [], {"/nl/oud/a": "/nl/a", "/nl/oud/b": "/nl/b", "/nl/ouder/a": "/nl/a"})[0]] == ["/nl/b", "/nl/a"]
 
 
 def url_blok(loc, lastmod, links):
@@ -211,7 +239,7 @@ def main():
         sys.exit("Te weinig pagina's in de Vendisto-sitemap; vorige versie blijft staan.")
 
     if not a.geen_controle:
-        codes = controleer([g[t] for g in groepen for t in TALEN] + [p for p, _ in losse], a.alles)
+        codes, naar = controleer([g[t] for g in groepen for t in TALEN] + [p for p, _ in losse], a.alles)
         voor = len(groepen)
         groepen = [g for g in groepen if codes.get(g["nl"]) == 200]
         losse = [(p, lm) for p, lm in losse if codes.get(p) == 200]
@@ -223,6 +251,8 @@ def main():
         print(f"weggelaten vertalingen die niet werken: {len(kapot)}")
         for p in kapot:
             print(f"  {codes.get(p)} {p}")
+        groepen, losse = verhuis(groepen, losse, naar)
+        print(f"verhuisde adressen gevolgd: {len(naar)}")
 
     for naam, n in bouw(groepen, losse):
         print(f"{naam}: {n} adressen")
