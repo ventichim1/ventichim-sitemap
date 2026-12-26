@@ -8411,18 +8411,6 @@
 "code": 200,
 "op": "2026-12-26T10:09:06+00:00"
 },
-"/nl/ketelonderhoud/reinigingsproducten/reinigingsproducten/reinigingsproducten/reinigingsset-warmtewisselaar-met-pat-700-en-sproeier": {
-"code": 302,
-"op": "2026-12-20T09:28:21+00:00"
-},
-"/fr/entretien-de-la-chaudiere/produits-de-nettoyage/produits-de-nettoyage/produits-de-nettoyage/kit-de-nettoyage-echangeur-avec-pat-700-et-pulverisateur": {
-"code": 302,
-"op": "2026-12-20T09:28:21+00:00"
-},
-"/en/boiler-maintenance/cleaning-products/cleaning-products/cleaning-products/heat-exchanger-cleaning-kit-with-pat-700-and-sprayer": {
-"code": 302,
-"op": "2026-12-20T09:28:21+00:00"
-},
 "/nl/schoorsteenveegmaterialen/veeghaspels/veeghaspels/veeghaspels/veeghaspel-glesvezel-m5": {
 "code": 200,
 "op": "2026-12-24T10:30:11+00:00"
@@ -8755,9 +8743,10 @@
 "code": 302,
 "op": "2026-12-24T10:30:11+00:00"
 },
-"/en/boiler-maintenance/diz-tools-for-hvac/diz-tools-for-hvac/werklampen/dubbel-270-kantelbare-oplaadbare-led-werklamp-met-magneet": {
-"code": 302,
-"op": "2026-12-24T10:30:11+00:00"
+"/en/boiler-maintenance/diz-tools-for-hvac/diz-tools-for-hvac/werklampen/rechargeable-led-work-light-with-magnet-double-270-tilt": {
+"code": 200,
+"op": "2026-12-26T21:04:44+00:00",
+"naar": "/en/rechargeable-led-work-light-with-magnet-double-270-tilt-dizw107"
 },
 "/nl/rookgasafvoer/concentrische-rookgasafvoer/metaloterm-us/metaloterm-us/concentrische-verkleiner-130-100mm": {
 "code": 200,
@@ -10351,9 +10340,10 @@
 "code": 302,
 "op": "2026-12-24T10:30:11+00:00"
 },
-"/en/boiler-maintenance/diz-tools-for-hvac/diz-tools-for-hvac/diz-tools-for-hvac/opvouwbaar-lekkagebad-hvac-10l-met-handvaten": {
-"code": 302,
-"op": "2026-12-24T10:30:11+00:00"
+"/en/boiler-maintenance/diz-tools-for-hvac/diz-tools-for-hvac/diz-tools-for-hvac/collapsible-hvac-drip-tray-10-l-with-handles": {
+"code": 200,
+"op": "2026-12-26T21:04:44+00:00",
+"naar": "/en/collapsible-hvac-drip-tray-10-l-with-handles-diz10l"
 },
 "/nl/houtkachels/max-blank-kachels/max-blank-toebehoren/ruiten-dichtingen-en-chamotte-max-blank/chamotteset-vuurhaard-bimschv-fase-2-max-blank-onderdeel-303161": {
 "code": 302,
@@ -12231,13 +12221,15 @@
 "code": 302,
 "op": "2026-12-24T10:30:11+00:00"
 },
-"/fr/entretien-de-la-chaudiere/outils-diz-pour-cvc/nettoyage-des-couteaux/nettoyage-des-couteaux/diz8573": {
-"code": 302,
-"op": "2026-12-24T10:30:11+00:00"
+"/fr/entretien-de-la-chaudiere/outils-diz-pour-cvc/nettoyage-des-couteaux/nettoyage-des-couteaux/couteau-de-nettoyage-a-poignee-ergonomique-pour-echangeurs-de-chaleur-360-mm": {
+"code": 200,
+"op": "2026-12-26T21:04:44+00:00",
+"naar": "/fr/couteau-de-nettoyage-avec-manche-pour-echangeurs-thermiques-diz8573"
 },
-"/en/boiler-maintenance/diz-tools-for-hvac/cleaning-knives/cleaning-knives/diz8573": {
-"code": 302,
-"op": "2026-12-24T10:30:11+00:00"
+"/en/boiler-maintenance/diz-tools-for-hvac/cleaning-knives/cleaning-knives/cleaning-knife-with-ergonomic-handle-for-heat-exchangers-360-mm": {
+"code": 200,
+"op": "2026-12-26T21:04:44+00:00",
+"naar": "/en/cleaning-knife-with-handle-for-heat-exchangers-diz8573"
 },
 "/nl/einhell-gereedschap/gereedschappen/meetapparatuur/laserwaterpassen/einhell-laserwaterpas-tc-ll-1": {
 "code": 302,
@@ -13371,13 +13363,13 @@
 "code": 302,
 "op": "2026-12-24T10:30:11+00:00"
 },
-"/fr/entretien-de-la-chaudiere/outils-diz-pour-cvc/outils-diz-pour-cvc/outils-diz-pour-cvc/diz001": {
+"/fr/entretien-de-la-chaudiere/outils-diz-pour-cvc/outils-diz-pour-cvc/outils-diz-pour-cvc/brosse-de-nettoyage-rotative-en-nylon-pour-echangeur-de-chaleur-rond": {
 "code": 302,
-"op": "2026-12-24T10:30:11+00:00"
+"op": "2026-12-26T21:04:44+00:00"
 },
-"/en/boiler-maintenance/diz-tools-for-hvac/diz-tools-for-hvac/diz-tools-for-hvac/diz001": {
+"/en/boiler-maintenance/diz-tools-for-hvac/diz-tools-for-hvac/diz-tools-for-hvac/rotating-nylon-cleaning-brush-for-round-heat-exchanger": {
 "code": 302,
-"op": "2026-12-24T10:30:11+00:00"
+"op": "2026-12-26T21:04:44+00:00"
 },
 "/nl/rookgasafvoer/concentrische-rookgasafvoer/concentrisch-systeem-voor-binnenplaatsing/cf-reeks-alu-pp-/dakdoorvoer-concentrisch-cf-reeks": {
 "code": 200,
@@ -20703,13 +20695,15 @@
 "code": 302,
 "op": "2026-12-24T10:30:11+00:00"
 },
-"/fr/entretien-de-la-chaudiere/outils-diz-pour-cvc/outils-diz-pour-cvc/outils-diz-pour-cvc/fuite-de-la-langue": {
-"code": 302,
-"op": "2026-12-24T10:30:11+00:00"
+"/fr/entretien-de-la-chaudiere/outils-diz-pour-cvc/outils-diz-pour-cvc/outils-diz-pour-cvc/langue-d-ecoulement-pour-fuites-d-eau": {
+"code": 200,
+"op": "2026-12-26T21:04:44+00:00",
+"naar": "/fr/langue-d-ecoulement-pour-fuites-d-eau-diz443"
 },
-"/en/boiler-maintenance/diz-tools-for-hvac/diz-tools-for-hvac/diz-tools-for-hvac/leaking-tongue": {
-"code": 302,
-"op": "2026-12-24T10:30:11+00:00"
+"/en/boiler-maintenance/diz-tools-for-hvac/diz-tools-for-hvac/diz-tools-for-hvac/leak-drain-tongue": {
+"code": 200,
+"op": "2026-12-26T21:04:44+00:00",
+"naar": "/en/leak-drain-tongue-diz443"
 },
 "/nl/einhell-gereedschap/outdoor/lampen/lampen/einhell-accu-lamp-te-cl-18-2500-li-ac-solo": {
 "code": 302,
@@ -21789,18 +21783,6 @@
 },
 "/en/flue-gas-venting-system/single-walled-flue-gas-exhaust/ferlux-thick-walled-stove-pipes-2mm/ferlux-thick-walled-stove-pipes-2mm/90-bend-with-inspection": {
 "code": 200,
-"op": "2026-12-24T10:30:11+00:00"
-},
-"/nl/ketelonderhoud/diz-tools-voor-hvac/onderhoudssets/onderhoudssets/reinigingskoffer-met-onderhoudstools": {
-"code": 302,
-"op": "2026-12-24T10:30:11+00:00"
-},
-"/fr/entretien-de-la-chaudiere/outils-diz-pour-cvc/kits-d-entretien/kits-d-entretien/mallette-de-nettoyage-avec-outils-d-entretien": {
-"code": 302,
-"op": "2026-12-24T10:30:11+00:00"
-},
-"/en/boiler-maintenance/diz-tools-for-hvac/maintenance-sets/maintenance-sets/reinigingskoffer-met-onderhoudstools": {
-"code": 302,
 "op": "2026-12-24T10:30:11+00:00"
 },
 "/nl/rookgasafvoer/enkelwandige-rookgasafvoer/inox-rvs/metaloterm-me/ondersteuning-licht-90-200mm-voor-band-voor-muurondersteuning": {
@@ -28726,6 +28708,31 @@
 "/en/wood-stoves/accessories-and-delivery/accessories-and-delivery/accessories-and-delivery/firewood-home-delivery": {
 "code": 302,
 "op": "2026-12-26T10:09:06+00:00"
+},
+"/nl/ketelonderhoud/reinigingsproducten/reinigingsproducten/reinigingsproducten/reinigingsset-warmtewisselaar-met-pat-700-en-sproeier": {
+"code": 302,
+"op": "2026-12-20T09:28:21+00:00"
+},
+"/fr/entretien-de-la-chaudiere/produits-de-nettoyage/produits-de-nettoyage/produits-de-nettoyage/kit-de-nettoyage-echangeur-avec-pat-700-et-pulverisateur": {
+"code": 302,
+"op": "2026-12-20T09:28:21+00:00"
+},
+"/en/boiler-maintenance/cleaning-products/cleaning-products/cleaning-products/heat-exchanger-cleaning-kit-with-pat-700-and-sprayer": {
+"code": 302,
+"op": "2026-12-20T09:28:21+00:00"
+},
+"/nl/ketelonderhoud/diz-tools-voor-hvac/onderhoudssets/onderhoudssets/reinigingskoffer-met-onderhoudstools": {
+"code": 302,
+"op": "2026-12-24T10:30:11+00:00"
+},
+"/fr/entretien-de-la-chaudiere/outils-diz-pour-cvc/kits-d-entretien/kits-d-entretien/mallette-de-nettoyage-avec-outils-d-entretien": {
+"code": 302,
+"op": "2026-12-24T10:30:11+00:00"
+},
+"/en/boiler-maintenance/diz-tools-for-hvac/maintenance-sets/maintenance-sets/cleaning-case-with-maintenance-tools": {
+"code": 200,
+"op": "2026-12-26T21:04:44+00:00",
+"naar": "/en/essentials-cleaning-case-with-maintenance-tools-for-cleaning-and-servicing-heating-boilers-dizkof1"
 },
 "/fr/assortiment": {
 "code": 200,
